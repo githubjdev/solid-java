@@ -1,0 +1,1 @@
+package br.com.jdev.solid.lsp.certo; public class Pinguim implements Ave { public void nadar(){ System.out.println("Pinguim nadando");}}

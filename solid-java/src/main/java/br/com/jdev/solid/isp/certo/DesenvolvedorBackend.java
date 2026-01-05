@@ -1,0 +1,1 @@
+package br.com.jdev.solid.isp.certo; public class DesenvolvedorBackend implements Programador { public void programar(){ System.out.println("Programando Java");}}

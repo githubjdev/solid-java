@@ -1,0 +1,1 @@
+package br.com.jdev.solid.dip.certo; public class Sistema { private final Banco banco; public Sistema(Banco banco){ this.banco=banco;} public void iniciar(){ banco.conectar(); }}

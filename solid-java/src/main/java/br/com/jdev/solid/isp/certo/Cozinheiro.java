@@ -1,0 +1,1 @@
+package br.com.jdev.solid.isp.certo; public interface Cozinheiro { void cozinhar(); }

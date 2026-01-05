@@ -1,0 +1,1 @@
+package br.com.jdev.solid.lsp.certo; public interface AveVoadora extends Ave { void voar(); }

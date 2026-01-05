@@ -1,0 +1,1 @@
+package br.com.jdev.solid.lsp.certo; public class Andorinha implements AveVoadora { public void voar(){ System.out.println("Andorinha voando");}}

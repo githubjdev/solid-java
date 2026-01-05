@@ -1,0 +1,1 @@
+package br.com.jdev.solid.dip.certo; public class PostgreSQL implements Banco { public void conectar(){ System.out.println("Conectando PostgreSQL"); }}

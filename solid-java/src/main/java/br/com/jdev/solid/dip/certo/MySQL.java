@@ -1,0 +1,1 @@
+package br.com.jdev.solid.dip.certo; public class MySQL implements Banco { public void conectar(){ System.out.println("Conectando MySQL"); }}

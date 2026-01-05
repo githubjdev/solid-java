@@ -1,0 +1,1 @@
+package br.com.jdev.solid.isp.certo; public class Chef implements Cozinheiro { public void cozinhar(){ System.out.println("Cozinhando prato gourmet");}}

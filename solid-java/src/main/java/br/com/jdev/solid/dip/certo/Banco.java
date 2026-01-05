@@ -1,0 +1,1 @@
+package br.com.jdev.solid.dip.certo; public interface Banco { void conectar(); }
